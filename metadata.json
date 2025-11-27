@@ -1,0 +1,9 @@
+{
+  "name": "Copy of SmartCycle",
+  "description": "An intelligent urban waste management application with gamification, AI-powered waste analysis, and real-time reporting.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone",
+    "geolocation"
+  ]
+}
